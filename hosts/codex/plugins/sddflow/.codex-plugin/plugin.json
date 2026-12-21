@@ -1,0 +1,74 @@
+{
+  "name": "sddflow",
+  "version": "0.6.0",
+  "description": "Checks, at git commit, push and PR/MR open, that the evidence the spec-driven methodology asks for exists and is current: a spec, a failing check seen, a quality gate run on the pushed tree, a review record, an audit. Learn, strict or autonomous; no file needed in the repo.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "methodology",
+    "spec-driven",
+    "gates",
+    "hooks",
+    "review"
+  ],
+  "skills": "./skills/",
+  "hooks": {
+    "hooks": {
+      "SessionStart": [
+        {
+          "matcher": "startup|resume|clear",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\""
+            }
+          ]
+        }
+      ],
+      "PreToolUse": [
+        {
+          "matcher": "Bash",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-run.sh\" gate.sh",
+              "timeout": 15
+            }
+          ]
+        },
+        {
+          "matcher": "AskUserQuestion",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/clarify-stop.sh\""
+            }
+          ]
+        }
+      ],
+      "Stop": [
+        {
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/clarify-stop.sh\""
+            }
+          ]
+        }
+      ],
+      "PostToolUse": [
+        {
+          "matcher": "Bash",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/observe.sh\""
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

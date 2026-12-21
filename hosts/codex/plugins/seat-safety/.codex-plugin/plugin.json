@@ -1,0 +1,25 @@
+{
+  "name": "seat-safety",
+  "version": "0.3.0",
+  "description": "Refuse unsafe shell signal commands.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "hooks": {
+    "hooks": {
+      "PreToolUse": [
+        {
+          "matcher": "Bash",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-run.sh\" kill-guard.py",
+              "timeout": 15
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "type": "object",
+  "required": [
+    "record",
+    "schema",
+    "commit",
+    "at",
+    "ran_against",
+    "boundary",
+    "discovered",
+    "executed",
+    "skipped"
+  ],
+  "properties": {
+    "record": {
+      "type": "string",
+      "enum": [
+        "e2e"
+      ]
+    },
+    "schema": {
+      "type": "integer",
+      "enum": [
+        2
+      ]
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ran_against": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "boundary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "discovered": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "executed": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "skipped": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

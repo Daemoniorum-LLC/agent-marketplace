@@ -1,0 +1,30 @@
+{
+  "PreToolUse-tmux-destructive-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./hostshim.sh PreToolUse sh ./hooks/guard-run.sh tmux-destructive-gate.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "PreToolUse-payload-provenance-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./hostshim.sh PreToolUse sh ./hooks/guard-run.sh payload-provenance-gate.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

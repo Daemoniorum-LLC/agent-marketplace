@@ -1,0 +1,15 @@
+{
+  "name": "devflow",
+  "version": "0.2.0",
+  "description": "Development workflow for any repo: triage a ticket or report, investigate code, implement test-first with a falsifiable proof and an independent self-review, and create or update tickets. GitHub and GitLab; Jira optional. Nothing is committed, pushed or written to a tracker before the approval point. No hooks, no bundled servers.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "triage",
+    "implement",
+    "tdd",
+    "tickets"
+  ]
+}

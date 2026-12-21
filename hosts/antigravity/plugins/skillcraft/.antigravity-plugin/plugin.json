@@ -1,0 +1,15 @@
+{
+  "name": "skillcraft",
+  "version": "0.3.1",
+  "description": "Write Agent Skills and evaluate them: an agent that writes, fixes and tests SKILL.md files, and a skill that checks whether agents pick a skill and whether it improves their work. No hooks, no bundled servers.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "skills",
+    "skill-authoring",
+    "evaluation",
+    "a-b-test"
+  ]
+}

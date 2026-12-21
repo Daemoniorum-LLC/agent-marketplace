@@ -1,0 +1,5 @@
+AGENT-TDD.md|2.1|The Cycle|5e8a7de428eed54e25f9fcce3ec399732e10a05c503929794a385c266e66bd33
+AGENT-TDD.md|2.5|A Test Nobody Has Seen Fail|5290df55e54c0586a465ea4298fb0f3865abc9c757b5ae799226f9992a2832ed
+MEASUREMENT-INTEGRITY.md|2.1|Can it fail? — the must-fail probe|49e8e75a328e536ea0511fdc4e538c2eeec98a865afedb610fe8cc83697709a9
+MEASUREMENT-INTEGRITY.md|2.4|Is this the artifact I think it is? — identity before result|f765038ebdf508edadcb011153d2fb07442ddcdbf5eda6151e2d655fc0e75a05
+MEASUREMENT-INTEGRITY.md|4|Reporting|cd6af0334b77da33acd9895849e90a5e94dfed6cbf9c2f358c6d0833c5f28458

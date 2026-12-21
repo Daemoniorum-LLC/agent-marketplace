@@ -1,0 +1,49 @@
+{
+  "name": "contextflow",
+  "version": "0.7.1",
+  "description": "Keeps a Claude Code session's context small. Measures the context after each turn, asks for a structured handoff at a threshold, checks it, and puts it back into the fresh conversation after a /clear. Arms a Stop hook and a SessionStart hook. Claude Code only; no servers.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "context",
+    "handoff",
+    "clear",
+    "tokens"
+  ],
+  "hooks": {
+    "hooks": {
+      "Stop": [
+        {
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/stop.sh\""
+            }
+          ]
+        }
+      ],
+      "SessionStart": [
+        {
+          "matcher": "clear",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-clear.sh\""
+            }
+          ]
+        },
+        {
+          "matcher": "startup|resume",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-clear.sh\""
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+Before I write the spec, 1 question.
+Q1 (D1, scope). Should this be a terminal tool or a web page?

@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "share": 0.40,
+  "minTurnsBetweenClears": 20,
+  "minThresholdTokens": 120000,
+  "handoffMaxAgeMinutes": 60,
+  "rotateMaxAgeMinutes": 60,
+  "ceilingTokens": 300000,
+  "cooldownGrowthTokens": 40000,
+  "clearBy": "person",
+  "perModel": {
+    "claude-haiku-5": { "tokens": 200000 },
+    "claude-opus-5": { "tokens": 200000 }
+  },
+  "windowByModel": {
+    "": 200000,
+    "claude-haiku-5": 1000000,
+    "claude-opus-5": 1000000
+  }
+}

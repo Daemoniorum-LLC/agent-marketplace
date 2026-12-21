@@ -1,0 +1,2 @@
+Before I write the spec, 1 question.
+Q1 (D1, scope). Where should the watering record be kept, and should it be stored as JSON or as CSV?

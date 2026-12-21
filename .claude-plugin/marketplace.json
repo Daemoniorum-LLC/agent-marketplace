@@ -1,0 +1,92 @@
+{
+  "name": "agent-tools",
+  "metadata": {
+    "description": "Agent tooling for Claude Code: development and review workflows, context management, safety gates, spec-driven evidence checks and skill writing.",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "Daemoniorum, LLC"
+  },
+  "plugins": [
+    {
+      "name": "seat-safety",
+      "description": "Refuse unsafe shell signal commands.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/seat-safety",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "devflow",
+      "description": "Triage, investigate, implement test-first and manage tickets in any repo.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/devflow",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "reviewflow",
+      "description": "Review a local diff or a hosted pull request against a ten-category review map.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/reviewflow",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "contextflow",
+      "description": "Keep a session's context small with a structured handoff at a threshold.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/contextflow",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "general-gates",
+      "description": "Refuse destructive tmux commands without an explicit socket and curl bodies read from shared temp files.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/general-gates",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "perspectives",
+      "description": "Challenge a design or a plan before the approval point, from several independent perspectives.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/perspectives",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "sddflow",
+      "description": "Check at commit, push and PR/MR open that the spec-driven evidence exists and is current: learn, strict or autonomous.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/sddflow",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "skillcraft",
+      "description": "Write Agent Skills and evaluate whether agents pick them and do better with them.",
+      "author": {
+        "name": "Daemon"
+      },
+      "source": "./plugins/skillcraft",
+      "category": "tooling",
+      "license": "MIT OR Apache-2.0"
+    }
+  ]
+}

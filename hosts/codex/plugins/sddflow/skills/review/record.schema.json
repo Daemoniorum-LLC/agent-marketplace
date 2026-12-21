@@ -1,0 +1,74 @@
+{
+  "type": "object",
+  "required": [
+    "record",
+    "schema",
+    "commit",
+    "at",
+    "worst",
+    "could_not_verify",
+    "by",
+    "base",
+    "algorithm",
+    "subject",
+    "exclusions"
+  ],
+  "properties": {
+    "record": {
+      "type": "string",
+      "enum": [
+        "review"
+      ]
+    },
+    "schema": {
+      "type": "integer",
+      "enum": [
+        2
+      ]
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "worst": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "[0-9a-zA-Z]"
+    },
+    "could_not_verify": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "algorithm": {
+      "type": "string",
+      "enum": [
+        "SHA-256"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

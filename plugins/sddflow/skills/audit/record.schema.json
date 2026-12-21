@@ -1,0 +1,138 @@
+{
+  "type": "object",
+  "required": [
+    "record",
+    "schema",
+    "commit",
+    "at",
+    "spec",
+    "rules",
+    "tasks",
+    "findings",
+    "could_not_check"
+  ],
+  "properties": {
+    "record": {
+      "type": "string",
+      "enum": [
+        "audit"
+      ]
+    },
+    "schema": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "spec": {
+      "type": "object",
+      "required": [
+        "path",
+        "hash"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hash": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "rules": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "path",
+        "version",
+        "hash"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "integer"
+        },
+        "hash": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "tasks": {
+      "type": "boolean"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "priority",
+          "kind",
+          "text",
+          "refs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "priority": {
+            "type": "string",
+            "enum": [
+              "CRITICAL",
+              "HIGH",
+              "MEDIUM",
+              "LOW",
+              "ACCEPTED"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "untested",
+              "no-task",
+              "orphan-task",
+              "deviation",
+              "gap",
+              "contradiction",
+              "rule-conflict",
+              "addition"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "could_not_check": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

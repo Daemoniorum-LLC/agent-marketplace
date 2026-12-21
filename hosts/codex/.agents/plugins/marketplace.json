@@ -1,0 +1,96 @@
+{
+  "name": "agent-tools",
+  "interface": {
+    "displayName": "Agent Tools"
+  },
+  "plugins": [
+    {
+      "name": "contextflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/contextflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "devflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/devflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "general-gates",
+      "source": {
+        "source": "local",
+        "path": "./plugins/general-gates"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "perspectives",
+      "source": {
+        "source": "local",
+        "path": "./plugins/perspectives"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "reviewflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reviewflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "sddflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sddflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "seat-safety",
+      "source": {
+        "source": "local",
+        "path": "./plugins/seat-safety"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "skillcraft",
+      "source": {
+        "source": "local",
+        "path": "./plugins/skillcraft"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

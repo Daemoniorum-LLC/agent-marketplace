@@ -1,0 +1,15 @@
+{
+  "name": "perspectives",
+  "version": "0.1.0",
+  "description": "Challenge a design or a plan before the approval point, from several independent perspectives. Four independent readers review a design; one fresh pessimist runs a pre-mortem on a plan. Read-only; no hooks, no bundled servers.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "design-review",
+    "pre-mortem",
+    "plan-check",
+    "red-team"
+  ]
+}

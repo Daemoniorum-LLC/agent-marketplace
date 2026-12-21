@@ -1,0 +1,36 @@
+{
+  "name": "general-gates",
+  "version": "0.4.0",
+  "description": "PreToolUse gates for any repo: refuse a destructive tmux command that does not name its own socket, and refuse a curl request body read from a shared temp file that is not the session's own. Each gate can be switched off in gates.json.",
+  "author": {
+    "name": "Daemon"
+  },
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "gates",
+    "tmux",
+    "curl",
+    "hooks"
+  ],
+  "hooks": {
+    "hooks": {
+      "PreToolUse": [
+        {
+          "matcher": "Bash",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-run.sh\" tmux-destructive-gate.sh",
+              "timeout": 15
+            },
+            {
+              "type": "command",
+              "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-run.sh\" payload-provenance-gate.sh",
+              "timeout": 15
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

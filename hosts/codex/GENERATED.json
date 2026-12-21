@@ -1,0 +1,1324 @@
+{
+  "generator": "agent-tools host builder",
+  "spec": "Marketplace host adapters (34)",
+  "host": "Codex CLI 0.162.1",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "source": "Published plugin selection",
+      "transform": "marketplace",
+      "sha256": "c653f08830d3b692bd913e87f4b34e55b43837da392be0f9a7bc7c60c745fe4e",
+      "mode": "0644"
+    },
+    {
+      "path": "README.md",
+      "source": "Codex installation guide template",
+      "transform": "host-readme",
+      "sha256": "3788ed29f70aed340fb8aecfab6c2f610f56a02304cc9becb6bbd7ca8f15120c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/.codex-plugin/plugin.json",
+      "source": "plugins/contextflow/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "2564daf4cdad21668e277e7e796df9fba508110264ae105cf585e91902181916",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/CHANGELOG.md",
+      "source": "plugins/contextflow/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "a973758fca0d2573a1bb5981895254675f47663ac7cef3265a929b38de2b90be",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/LICENSE-APACHE",
+      "source": "plugins/contextflow/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/LICENSE-MIT",
+      "source": "plugins/contextflow/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/NOTICE",
+      "source": "plugins/contextflow/NOTICE",
+      "transform": "copy",
+      "sha256": "a07e627c4552b247c528e559dac4e248462497c89442613cc4fea46a2e4fc674",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/README.md",
+      "source": "plugins/contextflow/README.md",
+      "transform": "copy",
+      "sha256": "9549c6a522506dcd71beaa6b48020b9d35b44b82ba15ded081d92822d61da753",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/defaults.json",
+      "source": "plugins/contextflow/defaults.json",
+      "transform": "copy",
+      "sha256": "62f1b8d78ffdbfd239eeb9c81b5b23807d61fdc09fd7b0c11a64f76c7a98efaf",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/contextflow/hooks/lib/cli.sh",
+      "source": "plugins/contextflow/hooks/lib/cli.sh",
+      "transform": "copy",
+      "sha256": "25aaa2e6810820467a2ad968e90719af76eea24dc6b87adfa039cf3c5ce3cd5a",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/contextflow/hooks/lib/config.sh",
+      "source": "plugins/contextflow/hooks/lib/config.sh",
+      "transform": "copy",
+      "sha256": "031db8dceaf2138827927d1e631b249225de738064446c01cb75d6831be9e518",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/contextflow/hooks/lib/handoff.sh",
+      "source": "plugins/contextflow/hooks/lib/handoff.sh",
+      "transform": "copy",
+      "sha256": "85932c747f3c8857a80f2c5da74fd26df9c57405d1c6d57460068e55757407b9",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/contextflow/hooks/lib/measure.sh",
+      "source": "plugins/contextflow/hooks/lib/measure.sh",
+      "transform": "copy",
+      "sha256": "d8662eb61e50aa755fdb3339d7ee5a6402382fb55f86ee74562d9f260e2cf80e",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/contextflow/hooks/lib/owner.sh",
+      "source": "plugins/contextflow/hooks/lib/owner.sh",
+      "transform": "copy",
+      "sha256": "5db8b96f8b385b356a2637f5da0851ec283bcb51b1faa66e26fb0582f369b291",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/contextflow/hooks/session-clear.sh",
+      "source": "plugins/contextflow/hooks/session-clear.sh",
+      "transform": "copy",
+      "sha256": "ccc67510b477360ee0ee47cffaa7af7dd7be0c3d38e2aaac5e2d98bbba244fa8",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/contextflow/hooks/stop.sh",
+      "source": "plugins/contextflow/hooks/stop.sh",
+      "transform": "copy",
+      "sha256": "d9d8b2c49cba05c0ab1a2f69103684f7fb655336acd01bddd046df48327057ee",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/devflow/.codex-plugin/plugin.json",
+      "source": "plugins/devflow/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "6d0ef6721c49b56a03abfc12c055ddb579964ccf37745eb3b1b5c6747b1fc854",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/CHANGELOG.md",
+      "source": "plugins/devflow/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "126840b554f8a80307a9990b723274ffb3f971a5a1f91cefce82084762afb09a",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/LICENSE-APACHE",
+      "source": "plugins/devflow/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/LICENSE-MIT",
+      "source": "plugins/devflow/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/NOTICE",
+      "source": "plugins/devflow/NOTICE",
+      "transform": "copy",
+      "sha256": "9a832dc464a4f9406955ec247932ce271e93a7e1106609114646f58df6813689",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/README.md",
+      "source": "plugins/devflow/README.md",
+      "transform": "copy",
+      "sha256": "0e7f08ca914f332ba431f2bc52d5e888f6658f8c97231aa0fb2e5c789f0516a8",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/implement/SKILL.md",
+      "source": "plugins/devflow/skills/implement/SKILL.md",
+      "transform": "copy",
+      "sha256": "995b107f1a1f9d6e02a31eda991e2dc3dd539f398fd982fdeff6af769ce92144",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/implement/ref/deliver.md",
+      "source": "plugins/devflow/skills/implement/ref/deliver.md",
+      "transform": "copy",
+      "sha256": "1bbbfd67b8522bd673eeae3b4c96e0a59cb5df6a4b64644b34a9c2eef7da062d",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/implement/ref/tdd.md",
+      "source": "plugins/devflow/skills/implement/ref/tdd.md",
+      "transform": "copy",
+      "sha256": "d46cf32635bebb5fda30e3567ccc95678cfab3ee7b5362ecc28b380ab69aa099",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/investigate/SKILL.md",
+      "source": "plugins/devflow/skills/investigate/SKILL.md",
+      "transform": "copy",
+      "sha256": "57800dd83a5e209e4a787dfff7b1b5dfd754c377994fd3067614e02ce74aa0f5",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/ticket/SKILL.md",
+      "source": "plugins/devflow/skills/ticket/SKILL.md",
+      "transform": "copy",
+      "sha256": "71ebf9aadeb33228888416ae3d5606f93bdd2cd1534b488f3188625c984ecbeb",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/ticket/ref/trackers.md",
+      "source": "plugins/devflow/skills/ticket/ref/trackers.md",
+      "transform": "copy",
+      "sha256": "43a31a964fb8ba09d3dc455dd00e843c5505051a9604172003475ff944d8363e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/triage/SKILL.md",
+      "source": "plugins/devflow/skills/triage/SKILL.md",
+      "transform": "copy",
+      "sha256": "aba7a44f3127ca960c3f1cd75e771c6faab422cdd07c92a5ec6017a8f97a6f7a",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/triage/ref/fanout.md",
+      "source": "plugins/devflow/skills/triage/ref/fanout.md",
+      "transform": "copy",
+      "sha256": "fd0a9bf298d395c0bc0de74b880bc0a515527d6eecc2bdbfd9943e723c3ceea4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/triage/ref/proof.md",
+      "source": "plugins/devflow/skills/triage/ref/proof.md",
+      "transform": "copy",
+      "sha256": "27315a2c38ac2e4e86a7f1af40c3b239ce651a31430af9b59e0e253f4fe4fc90",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/devflow/skills/triage/ref/stages.md",
+      "source": "plugins/devflow/skills/triage/ref/stages.md",
+      "transform": "copy",
+      "sha256": "e2619b90be4cd0e0f0aaddbcc0cf54177adb1729f4b898d5d7050b42587f2f61",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/.codex-plugin/plugin.json",
+      "source": "plugins/general-gates/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "49a402d753e90f74f58a47bbb14f5ae177a24d805fb23d87faf7753722f0a761",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/CHANGELOG.md",
+      "source": "plugins/general-gates/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "42a2531a8d124f40bd4a86b87dd83d76d9e3c439705f4583bc490152e38834d6",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/LICENSE-APACHE",
+      "source": "plugins/general-gates/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/LICENSE-MIT",
+      "source": "plugins/general-gates/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/NOTICE",
+      "source": "plugins/general-gates/NOTICE",
+      "transform": "copy",
+      "sha256": "e69cfa9f76b196422a2985bffe1c6f738b4cd6fa427cb7aff0a5f2a589f7ec84",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/README.md",
+      "source": "plugins/general-gates/README.md",
+      "transform": "copy",
+      "sha256": "95136fcb712a6c41ae61dbcdcb6e08d550a936a44d658b62f838043d5487651d",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/guard-run.sh",
+      "source": "plugins/general-gates/hooks/guard-run.sh",
+      "transform": "copy",
+      "sha256": "564edca7ca61191abedce2ade1c3afdb5caf308c54628ad169848d9a24ed598c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent-bound.sh",
+      "source": "plugins/general-gates/hooks/lib/command-intent-bound.sh",
+      "transform": "copy",
+      "sha256": "a37f447f798e29d0c376459cad7df55edd4fff346b6a4ccd4fad11413e13be2a",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent-expand.awk",
+      "source": "plugins/general-gates/hooks/lib/command-intent-expand.awk",
+      "transform": "copy",
+      "sha256": "edccbe302d88dfe8aa2c5a4283d75cfb002739dd763041743cd9ca97fd876aa7",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent-fast.sh",
+      "source": "plugins/general-gates/hooks/lib/command-intent-fast.sh",
+      "transform": "copy",
+      "sha256": "3bb2299bb057a661c601f9a3f97a6853f83258bbe33a58a99067a972ad85dfd0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent-full.sh",
+      "source": "plugins/general-gates/hooks/lib/command-intent-full.sh",
+      "transform": "copy",
+      "sha256": "d4612644bfd0aeb1358833406596cc9e6004c39d5d496fc9983d46e412dc5318",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent-rules.awk",
+      "source": "plugins/general-gates/hooks/lib/command-intent-rules.awk",
+      "transform": "copy",
+      "sha256": "8a1ad4f3e6fa6e00b79039e192cc0741f8bd17174d335f1232509060d0778922",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent-words.awk",
+      "source": "plugins/general-gates/hooks/lib/command-intent-words.awk",
+      "transform": "copy",
+      "sha256": "3fb720d45a526bf2af980a4f4b32937a9f561ac189b77a1b14d9f1f10153bde4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-intent.sh",
+      "source": "plugins/general-gates/hooks/lib/command-intent.sh",
+      "transform": "copy",
+      "sha256": "ba1c618e786c2ce253031d3d8bc9bb8b27a9d39372bdc540c22d17a54fba72fd",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/command-skeleton.awk",
+      "source": "plugins/general-gates/hooks/lib/command-skeleton.awk",
+      "transform": "copy",
+      "sha256": "1c139fdd70fe8a725fe2e9dd584cd6c43ed9e647a2bfcc51b20c9df281e1b433",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/gate-enabled.sh",
+      "source": "plugins/general-gates/hooks/lib/gate-enabled.sh",
+      "transform": "copy",
+      "sha256": "d387c41583b65f98f91e51b30c3a4573989fe461d4f808b4ffd608667245a563",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/lib/gated-repo.sh",
+      "source": "plugins/general-gates/hooks/lib/gated-repo.sh",
+      "transform": "copy",
+      "sha256": "844ec70e191f8aa2cbe34b5b670212309eae906d35edb6fdfcf4c85e2c872a1d",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/general-gates/hooks/payload-provenance-gate.sh",
+      "source": "plugins/general-gates/hooks/payload-provenance-gate.sh",
+      "transform": "copy",
+      "sha256": "a72fdb2b1e904146ffb079ea6100cb1c462026c2f429b95487d3a8d6b66246e0",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/general-gates/hooks/tmux-destructive-gate.sh",
+      "source": "plugins/general-gates/hooks/tmux-destructive-gate.sh",
+      "transform": "copy",
+      "sha256": "e7d203341f846b6430e8db0dc9f43129a740d07be67c21cd4346ecf244418e3d",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/perspectives/.codex-plugin/plugin.json",
+      "source": "plugins/perspectives/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "a7dce3459e06b13cd68ae1c07e9739cd763213b07b5ea459267d4a9048ad0f19",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/CHANGELOG.md",
+      "source": "plugins/perspectives/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "e32535da25f230e3bc95d56a13d1f907d167d1f0f05b4e2c38cd6d89ac277111",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/LICENSE-APACHE",
+      "source": "plugins/perspectives/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/LICENSE-MIT",
+      "source": "plugins/perspectives/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/NOTICE",
+      "source": "codex perspectives attribution template",
+      "transform": "copy",
+      "sha256": "30294c5241eab598cdc37ee0380ecffdcdcb19f1f87782bb64447d67a4de7bab",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/README.md",
+      "source": "plugins/perspectives/README.md",
+      "transform": "copy",
+      "sha256": "63b288794083ee79febb06cfc5e689c20f30f3cec6b4c8dd94aa0274395bfbb8",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/skills/design-review/SKILL.md",
+      "source": "plugins/perspectives/skills/design-review/SKILL.md",
+      "transform": "copy",
+      "sha256": "d1ff0d392e9ccc41283de0ae4d66d2186785beef8d57042b5b83b8a9e8ac5119",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/skills/design-review/ref/brief.md",
+      "source": "plugins/perspectives/skills/design-review/ref/brief.md",
+      "transform": "copy",
+      "sha256": "080e86204d2f63662c5938fa01dc55d39ddd9bef1bbad0f9cea8a5a8e099f083",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/skills/design-review/ref/synthesis.md",
+      "source": "plugins/perspectives/skills/design-review/ref/synthesis.md",
+      "transform": "copy",
+      "sha256": "2874631d553a0db1097b14f40a0bb6af2910c0826dd430e5c6b81aba7ed6b8c4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/skills/plan-check/SKILL.md",
+      "source": "plugins/perspectives/skills/plan-check/SKILL.md",
+      "transform": "copy",
+      "sha256": "f9b9a19ced448a52bf56bb77e1e45fc4b257eec26b81d770d45558ad6de60d84",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/perspectives/skills/plan-check/ref/premortem.md",
+      "source": "plugins/perspectives/skills/plan-check/ref/premortem.md",
+      "transform": "copy",
+      "sha256": "fdfd352c761fd6d523e94ab7930a1d2df766249b5b6c2ee98734dc0678c5313e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/.codex-plugin/plugin.json",
+      "source": "plugins/reviewflow/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "625c0854d220be88874132849ff60c37b3a6263b7c54829b8529fa104514eb41",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/CHANGELOG.md",
+      "source": "plugins/reviewflow/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "34e1b1fcb072b0dc874f8fe97e36e1be74aa5c0238766231f56752871bc07b8f",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/LICENSE-APACHE",
+      "source": "plugins/reviewflow/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/LICENSE-MIT",
+      "source": "plugins/reviewflow/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/NOTICE",
+      "source": "codex reviewflow attribution template",
+      "transform": "copy",
+      "sha256": "bb3992df49dbd0cc8d6fd851b045531164ebe9759ebf7ef56e7a6dd2ff36f9b5",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/README.md",
+      "source": "plugins/reviewflow/README.md",
+      "transform": "copy",
+      "sha256": "a2da1731612e47ab72ebac172cd1d9c7a96e158e0d8494cdb90db02cdf4cc2d2",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review-pr/SKILL.md",
+      "source": "plugins/reviewflow/skills/review-pr/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "1ddc5bd70b878920920b99e35262d77d3e0ceb49d9ab2ca6ad41ee9890ef543e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review-pr/ref/hosts.md",
+      "source": "plugins/reviewflow/skills/review-pr/ref/hosts.md",
+      "transform": "copy",
+      "sha256": "16e0ce8be444543bf9ce267df6e29c8f693b647c214e8c5dc3dedcf542f4e1b3",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review-pr/ref/posting.md",
+      "source": "plugins/reviewflow/skills/review-pr/ref/posting.md",
+      "transform": "copy",
+      "sha256": "1445b073613b6726fac40d0ac7eee679edeba2cf0be033a01c50ff185ab25cd4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review-pr/ref/rounds.md",
+      "source": "plugins/reviewflow/skills/review-pr/ref/rounds.md",
+      "transform": "copy",
+      "sha256": "4b4150067e05ec6a4942efba44c6980751fcbb46b9b6d12a0dc507b4aa99ff91",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/SKILL.md",
+      "source": "plugins/reviewflow/skills/review/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "32fb14854d3f0ad8d5751e9121a8b5e135f93eaa627c9a45dc4a63405325b425",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/ref/evidence.md",
+      "source": "plugins/reviewflow/skills/review/ref/evidence.md",
+      "transform": "copy",
+      "sha256": "792a67062cfb23a92f05a52053d9292445112098f91d15cdc29dff4c929236ac",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/ref/finding.md",
+      "source": "plugins/reviewflow/skills/review/ref/finding.md",
+      "transform": "copy",
+      "sha256": "d32c67d45d90552bc0ef358614f2231bb381c87be2ea4d4c71359baaee77d1cc",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/ref/refutation.md",
+      "source": "plugins/reviewflow/skills/review/ref/refutation.md",
+      "transform": "copy",
+      "sha256": "d188ea311a9e83b189b4d3d49928eaa059022dae1ff4c1189fc523fc1cfae2e0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/ref/review-map.md",
+      "source": "plugins/reviewflow/skills/review/ref/review-map.md",
+      "transform": "copy",
+      "sha256": "558e4e607b91676b01251d91758c4bd9ae901626eb32548c29a686acce987537",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/ref/risk.md",
+      "source": "plugins/reviewflow/skills/review/ref/risk.md",
+      "transform": "copy",
+      "sha256": "3f3f37bfae30ae84b2a3db65b2380a2f01a48a799ddc8e2ee40c6c484ce7e933",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/reviewflow/skills/review/ref/tests.md",
+      "source": "plugins/reviewflow/skills/review/ref/tests.md",
+      "transform": "copy",
+      "sha256": "4dff173c8b6875c37a7ba1c6ad6332380e0438c79fc488327c828a7950af9d46",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/.codex-plugin/plugin.json",
+      "source": "plugins/sddflow/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "1ff56a03464de72d40605e3cd8d8bfb85a3389268957806dc97a62deccff030c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/CHANGELOG.md",
+      "source": "plugins/sddflow/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "9946ed268267193d47a3393d349d5f2222db83621c2b8bd5f484bf6d0af44ee4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/LICENSE-APACHE",
+      "source": "plugins/sddflow/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/LICENSE-MIT",
+      "source": "plugins/sddflow/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/NOTICE",
+      "source": "plugins/sddflow/NOTICE",
+      "transform": "copy",
+      "sha256": "a37881f4cbd950661b48a8ff2db545ebe3043067bf52aa8a7813e26ffd798e38",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/README.md",
+      "source": "plugins/sddflow/README.md",
+      "transform": "copy",
+      "sha256": "daaf86e671ec1e124265957d85c4af58ba2652b02055095dfaa97320274a9425",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/clarify-stop.sh",
+      "source": "plugins/sddflow/hooks/clarify-stop.sh",
+      "transform": "copy",
+      "sha256": "101909a67af02cfcaccd4dfb91429f4f3f992061b62eedc8f5d5a1df5b166700",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/gate.sh",
+      "source": "plugins/sddflow/hooks/gate.sh",
+      "transform": "copy",
+      "sha256": "386a8b28f208a85840ccae316bd7378ee45f1e92a5bd558927adad7ac96b6cac",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/guard-run.sh",
+      "source": "plugins/sddflow/hooks/guard-run.sh",
+      "transform": "copy",
+      "sha256": "564edca7ca61191abedce2ade1c3afdb5caf308c54628ad169848d9a24ed598c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent-bound.sh",
+      "source": "plugins/sddflow/hooks/lib/command-intent-bound.sh",
+      "transform": "copy",
+      "sha256": "a37f447f798e29d0c376459cad7df55edd4fff346b6a4ccd4fad11413e13be2a",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent-expand.awk",
+      "source": "plugins/sddflow/hooks/lib/command-intent-expand.awk",
+      "transform": "copy",
+      "sha256": "edccbe302d88dfe8aa2c5a4283d75cfb002739dd763041743cd9ca97fd876aa7",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent-fast.sh",
+      "source": "plugins/sddflow/hooks/lib/command-intent-fast.sh",
+      "transform": "copy",
+      "sha256": "3bb2299bb057a661c601f9a3f97a6853f83258bbe33a58a99067a972ad85dfd0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent-full.sh",
+      "source": "plugins/sddflow/hooks/lib/command-intent-full.sh",
+      "transform": "copy",
+      "sha256": "d4612644bfd0aeb1358833406596cc9e6004c39d5d496fc9983d46e412dc5318",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent-rules.awk",
+      "source": "plugins/sddflow/hooks/lib/command-intent-rules.awk",
+      "transform": "copy",
+      "sha256": "8a1ad4f3e6fa6e00b79039e192cc0741f8bd17174d335f1232509060d0778922",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent-words.awk",
+      "source": "plugins/sddflow/hooks/lib/command-intent-words.awk",
+      "transform": "copy",
+      "sha256": "3fb720d45a526bf2af980a4f4b32937a9f561ac189b77a1b14d9f1f10153bde4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-intent.sh",
+      "source": "plugins/sddflow/hooks/lib/command-intent.sh",
+      "transform": "copy",
+      "sha256": "ba1c618e786c2ce253031d3d8bc9bb8b27a9d39372bdc540c22d17a54fba72fd",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/command-skeleton.awk",
+      "source": "plugins/sddflow/hooks/lib/command-skeleton.awk",
+      "transform": "copy",
+      "sha256": "1c139fdd70fe8a725fe2e9dd584cd6c43ed9e647a2bfcc51b20c9df281e1b433",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/evidence.sh",
+      "source": "plugins/sddflow/hooks/lib/evidence.sh",
+      "transform": "copy",
+      "sha256": "7fcc21af89ada700275312ce240464ca1919205dc5d3ae34add84d93e71b3287",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/gated-repo.sh",
+      "source": "plugins/sddflow/hooks/lib/gated-repo.sh",
+      "transform": "copy",
+      "sha256": "844ec70e191f8aa2cbe34b5b670212309eae906d35edb6fdfcf4c85e2c872a1d",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/git-globals.sh",
+      "source": "plugins/sddflow/hooks/lib/git-globals.sh",
+      "transform": "copy",
+      "sha256": "79fb64ff51738d38e455a226cec5d5edbc6f40b4162909a83c9014ab3cb34dfb",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/infer.sh",
+      "source": "plugins/sddflow/hooks/lib/infer.sh",
+      "transform": "copy",
+      "sha256": "6f3be31f32bc655f569afc9a164ade260768a1dafb220c4d00c81e50cf3b9424",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/ledger.sh",
+      "source": "plugins/sddflow/hooks/lib/ledger.sh",
+      "transform": "copy",
+      "sha256": "7e5fb6cc1d4f0d82b1a5f182a0128e28b689c0ceeaf4648332696d9040b4c804",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/mode.sh",
+      "source": "plugins/sddflow/hooks/lib/mode.sh",
+      "transform": "copy",
+      "sha256": "329c5b8fe3438161721675e460ca1b39a613be7e44ddb1418deed5caf197d52d",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/privacy.sh",
+      "source": "plugins/sddflow/hooks/lib/privacy.sh",
+      "transform": "copy",
+      "sha256": "6467f7355af657bf6c8a30f09a748a6942f6a77d7ed22d3200ca47adf426f265",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/records.sh",
+      "source": "plugins/sddflow/hooks/lib/records.sh",
+      "transform": "copy",
+      "sha256": "8d7c17698169027dd0f2ab23041ae97fd24efee59d8822ff832e71282bc68da1",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/rules.sh",
+      "source": "plugins/sddflow/hooks/lib/rules.sh",
+      "transform": "copy",
+      "sha256": "f5e2f39820122edc48012a1431fa75817c24e36df71e66ecf641800dd3b61656",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/schema-check.jq",
+      "source": "plugins/sddflow/hooks/lib/schema-check.jq",
+      "transform": "copy",
+      "sha256": "fd6a2a15f2050dc868007da3508a1865488a12780400318e0571c179a44554c0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/lib/selection.sh",
+      "source": "plugins/sddflow/hooks/lib/selection.sh",
+      "transform": "copy",
+      "sha256": "eb989b465d7ddddad1d717474e99f4a3b73c2c8aa26f7e3aadc4455299b10a2e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/observe.sh",
+      "source": "plugins/sddflow/hooks/observe.sh",
+      "transform": "copy",
+      "sha256": "7aab545927a0fb4453dfe8c29ac4241303e63f8755ff3cc6bce206e881d67d81",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/session-start.sh",
+      "source": "plugins/sddflow/hooks/session-start.sh",
+      "transform": "copy",
+      "sha256": "c84696552b87a74aee990e73b2021952dc798404d672865ee9083ea2a5d8b6bd",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/hooks/status.sh",
+      "source": "plugins/sddflow/hooks/status.sh",
+      "transform": "copy",
+      "sha256": "9aed229b7f7ba299d3bf8487bc468f4be45374e4782823204c7577d9e425d9d6",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/ADOPTING.md",
+      "source": "plugins/sddflow/methodologies/ADOPTING.md",
+      "transform": "copy",
+      "sha256": "8887aa1e148ab5f7b98efa6a0e308cfd525f56cab5720e9fef95e9b03f8ae3e2",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/AGENT-DOCUMENTATION.md",
+      "source": "plugins/sddflow/methodologies/AGENT-DOCUMENTATION.md",
+      "transform": "copy",
+      "sha256": "9976e529346f897236b936fdf80c8145cdbd70cd61293cc02776550bfbaeba42",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/AGENT-TDD.md",
+      "source": "plugins/sddflow/methodologies/AGENT-TDD.md",
+      "transform": "copy",
+      "sha256": "594b401d00f86078134d8e330979fe81165809b71ce7c1d6c9cfe0b1d70b8b68",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/ARCHITECTURAL-CONSTRAINTS.md",
+      "source": "plugins/sddflow/methodologies/ARCHITECTURAL-CONSTRAINTS.md",
+      "transform": "copy",
+      "sha256": "21ca521b9654bd70cc2088c47345a8ebf16374fd12838814c746ee8325333749",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/BEHAVIOR-SCENARIOS.md",
+      "source": "plugins/sddflow/methodologies/BEHAVIOR-SCENARIOS.md",
+      "transform": "copy",
+      "sha256": "8178cb718f703f3536dd83fed8ea2f250cdadc2e560db7ba1fc7093cae0f24e3",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/CODE-REVIEW.md",
+      "source": "plugins/sddflow/methodologies/CODE-REVIEW.md",
+      "transform": "copy",
+      "sha256": "077da5de25131b21076df2d675da03e6ab54d333f4fa8710d7bcf3e4437eefaa",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/COMPLIANCE-AUDITS.md",
+      "source": "plugins/sddflow/methodologies/COMPLIANCE-AUDITS.md",
+      "transform": "copy",
+      "sha256": "f10a760d9ba8d01f8baf9f2bdc485e736baa872a1b13d5bcc148970edd19dc0e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/DIAGRAMS.md",
+      "source": "plugins/sddflow/methodologies/DIAGRAMS.md",
+      "transform": "copy",
+      "sha256": "a20d488924d8c36fe77ea71e534667f7689d1ff7932038bf870048c2bd27a9c2",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/DOMAIN-MODELING.md",
+      "source": "plugins/sddflow/methodologies/DOMAIN-MODELING.md",
+      "transform": "copy",
+      "sha256": "62011f11ec90be84a3f686dd65691e7cd0923f4d3bf793520c1860bbf381a2ba",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/LIFECYCLE.md",
+      "source": "plugins/sddflow/methodologies/LIFECYCLE.md",
+      "transform": "copy",
+      "sha256": "2cfd3f9c6bfd5f41fafdc475f67bf895254b2765dce610c410bf0794aa10a0bf",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/LIVE-E2E-VERIFICATION.md",
+      "source": "plugins/sddflow/methodologies/LIVE-E2E-VERIFICATION.md",
+      "transform": "copy",
+      "sha256": "6352bb031b3c06e3e62af8d916d0c305c7510d83a79227ec0e6491eec5422590",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/MEASUREMENT-INTEGRITY.md",
+      "source": "plugins/sddflow/methodologies/MEASUREMENT-INTEGRITY.md",
+      "transform": "copy",
+      "sha256": "1945fb561864374b1a8e63ada9dbe85b621ac1c35099b1df252f4b932488fc83",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/PROJECT-COORDINATION.md",
+      "source": "plugins/sddflow/methodologies/PROJECT-COORDINATION.md",
+      "transform": "copy",
+      "sha256": "7053ecbad32c8b9df4f7ba09ccba7e7ef4bebcb0415a8ee6d41cc696b4c840f4",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/QUALITY-ATTRIBUTES.md",
+      "source": "plugins/sddflow/methodologies/QUALITY-ATTRIBUTES.md",
+      "transform": "copy",
+      "sha256": "1f0da97ff0222e0e212440c800f82688d110abae60869c3d3535e9790dd334e6",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/SECURITY.md",
+      "source": "plugins/sddflow/methodologies/SECURITY.md",
+      "transform": "copy",
+      "sha256": "6b266f02185cdfcdcb22642b8035d38b86f6cbd96758394d089886174f70b9c9",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/SPEC-DRIVEN-DEVELOPMENT.md",
+      "source": "plugins/sddflow/methodologies/SPEC-DRIVEN-DEVELOPMENT.md",
+      "transform": "copy",
+      "sha256": "cd6f87e1ee816cd0ca859c8f5f341549d9f3d882fe884b152bf2b4e3e5604d26",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/SPEC-FORMATTING.md",
+      "source": "plugins/sddflow/methodologies/SPEC-FORMATTING.md",
+      "transform": "copy",
+      "sha256": "15b2e6db70550b6041484e8bc050d3978319f055cafcf4d3b1c4e1c79457d350",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/UI-UX-DESIGN.md",
+      "source": "plugins/sddflow/methodologies/UI-UX-DESIGN.md",
+      "transform": "copy",
+      "sha256": "811fdc7f8c684bc104a3e0703ba9fd60b8418c4af3a34949e330588635a8fd5e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/methodologies/index.md",
+      "source": "plugins/sddflow/methodologies/index.md",
+      "transform": "copy",
+      "sha256": "b3384756a262fcd6b75bf6965961e7172059430235384888927b20821121d90e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/audit/SKILL.md",
+      "source": "plugins/sddflow/skills/audit/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "f03936926f08f0985cff26ca60bd99aeb7cc08d650de493a0108140ece4712a7",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/audit/record.schema.json",
+      "source": "plugins/sddflow/skills/audit/record.schema.json",
+      "transform": "copy",
+      "sha256": "a901383b130e9ef553ed4ade831784d5d00cf948447df7e83b292b2c51dd9a9d",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/audit/sources.txt",
+      "source": "plugins/sddflow/skills/audit/sources.txt",
+      "transform": "copy",
+      "sha256": "d20e3d4925cdf1d3ec427bb5376159293562fa2edf1220d44da7b601f6bef32e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/checklist/SKILL.md",
+      "source": "plugins/sddflow/skills/checklist/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "680a6181eab5bae8cdb4e4142bf93fbf86822845c1be450da8a52c3eed7161a3",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/checklist/record.schema.json",
+      "source": "plugins/sddflow/skills/checklist/record.schema.json",
+      "transform": "copy",
+      "sha256": "62a35dfdbcef68d6618546d04db800d3ae95a4690552ea890bf3f5e55ac0b844",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/checklist/sources.txt",
+      "source": "plugins/sddflow/skills/checklist/sources.txt",
+      "transform": "copy",
+      "sha256": "ebfe9054d01fcb2fa82bd5702900fe0869fcc9675e1e3ae48e7850338c2da0b2",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/constraints/SKILL.md",
+      "source": "plugins/sddflow/skills/constraints/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "ff83d1526b528ef3dbe369c1a0d2d97d6aa4a2a6f0975ea413c11f50d48d9fa0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/constraints/sources.txt",
+      "source": "plugins/sddflow/skills/constraints/sources.txt",
+      "transform": "copy",
+      "sha256": "d63133b7d88aefde72fe33408ee394abac9ef806f64f5201dd75fa3ab6b7ecd5",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/docs/SKILL.md",
+      "source": "plugins/sddflow/skills/docs/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "a029730001bd851cd9f43180bd227f14351b18535b19cf79816da71d42f05b78",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/docs/sources.txt",
+      "source": "plugins/sddflow/skills/docs/sources.txt",
+      "transform": "copy",
+      "sha256": "679033a6b24e221b6131922f13b4f172cbb9216c38fcb37ffd0f442952f7e7a6",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/e2e/SKILL.md",
+      "source": "plugins/sddflow/skills/e2e/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "1fbc402b35c2f48b56da2cf7837a7032c4b732e04e908c728a2f8138117ee3a7",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/e2e/record.schema.json",
+      "source": "plugins/sddflow/skills/e2e/record.schema.json",
+      "transform": "copy",
+      "sha256": "9299036c8d84be6dcd800e7c39144bd9dfd0dbb253f4806727d362c7b8d49256",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/e2e/sources.txt",
+      "source": "plugins/sddflow/skills/e2e/sources.txt",
+      "transform": "copy",
+      "sha256": "ee934033e9746d356b5aa8227a26e4fe2037010a6fa59e02c4125ed23155a93e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/record/SKILL.md",
+      "source": "plugins/sddflow/skills/record/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "62dfa90e82b2960cb187fe9dfd6f5c302b2547383f10f1586af05f617243b061",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/red/SKILL.md",
+      "source": "plugins/sddflow/skills/red/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "6d28d1cb834fb61a8d567348924898d0483ba841be30ccc7760104198af7950f",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/red/sources.txt",
+      "source": "plugins/sddflow/skills/red/sources.txt",
+      "transform": "copy",
+      "sha256": "d65450abbe7e475d1dba50f52e369a81125aa773d9995153e742611bd33cca8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/review/SKILL.md",
+      "source": "plugins/sddflow/skills/review/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "f65ce8852efe15ec56c9efa48699cbedfaddd00da27992571c0e05137ca43e7b",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/review/record.schema.json",
+      "source": "plugins/sddflow/skills/review/record.schema.json",
+      "transform": "copy",
+      "sha256": "6faac54c61eec500308d0b06361888fdb11307734bf62e3ad7aa189ed29bef67",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/review/sources.txt",
+      "source": "plugins/sddflow/skills/review/sources.txt",
+      "transform": "copy",
+      "sha256": "c62bd6a67fd8ffbec8c18358b634dc0e67b6de75ac43a3e36f3c2fc012397576",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/spec/SKILL.md",
+      "source": "plugins/sddflow/skills/spec/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "d9ead0b11c2eedd54fce7fe95f47fc2f47a3532387f5728ce411f0ab86fa4888",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/spec/approval.py",
+      "source": "plugins/sddflow/skills/spec/approval.py",
+      "transform": "copy",
+      "sha256": "a624b936984cae57c0e596058ec88483e6a52c39bf572286b7fde5c903b60e65",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/spec/clarify-check.sh",
+      "source": "plugins/sddflow/skills/spec/clarify-check.sh",
+      "transform": "copy",
+      "sha256": "1c91f4a6069ca4e8138bc7db9c26421297cf3163b4363ae9c7f809f5a014be08",
+      "mode": "0755"
+    },
+    {
+      "path": "plugins/sddflow/skills/spec/ref/clarify.md",
+      "source": "plugins/sddflow/skills/spec/ref/clarify.md",
+      "transform": "plugin-root-note",
+      "sha256": "ba56d087a0cd48afb50913f6ab6133a9147def54601600a9f92fda242c7f7aa5",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/spec/sources.txt",
+      "source": "plugins/sddflow/skills/spec/sources.txt",
+      "transform": "copy",
+      "sha256": "fe2cecfc7d74624d0898ff9fed6b7842786e06d3415d1ad12dc06545addfe0db",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/status/SKILL.md",
+      "source": "plugins/sddflow/skills/status/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "c0c499137e1268ff24e054f5a3babe8eadc4c4bf5496973eff1c1e5cc15d68ca",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/tasks/SKILL.md",
+      "source": "plugins/sddflow/skills/tasks/SKILL.md",
+      "transform": "plugin-root-note",
+      "sha256": "a1751e01a19e7905be1f3e5e7db49d0454c0db7e9c1b2430c1298fdede80b1e9",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/tasks/sources.txt",
+      "source": "plugins/sddflow/skills/tasks/sources.txt",
+      "transform": "copy",
+      "sha256": "e160b9103b25ab3e5ef55c00ed68f56ae8c65a72fc4ef5a51d762bf5b4f9ab7a",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/wellness/SKILL.md",
+      "source": "plugins/sddflow/skills/wellness/SKILL.md",
+      "transform": "copy",
+      "sha256": "8d4c9dbe44077e825a0f1665b2c214ecdf0e68afa771dc3ae2c386a05b3e16fe",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/sddflow/skills/wellness/sources.txt",
+      "source": "plugins/sddflow/skills/wellness/sources.txt",
+      "transform": "copy",
+      "sha256": "f1afc05f2669cd24e134ce0f2386c84e4f052bdeb9b049b094dcc59a53a7d4b5",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/.codex-plugin/plugin.json",
+      "source": "plugins/seat-safety/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "74a07d58d56d427634f2b90029ef4fe1d8267ba9a5b7a7da92651a86e2df7cc7",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/CHANGELOG.md",
+      "source": "plugins/seat-safety/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "7f085797e9f4176708811610f4f57570a2750018f051dca4a1b4dd9eabddd162",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/LICENSE-APACHE",
+      "source": "plugins/seat-safety/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/LICENSE-MIT",
+      "source": "plugins/seat-safety/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/NOTICE",
+      "source": "codex seat-safety attribution template",
+      "transform": "copy",
+      "sha256": "b3fe54097d45a17e48d3c6190f38db598b63c33a3fe5d19a9a38527b13b77738",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/README.md",
+      "source": "plugins/seat-safety/README.md",
+      "transform": "copy",
+      "sha256": "1c0849c8622220d396429aa682b6dd1870bde8e99abe241bd2bb8338627e3ee9",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/guard-run.sh",
+      "source": "plugins/seat-safety/hooks/guard-run.sh",
+      "transform": "copy",
+      "sha256": "564edca7ca61191abedce2ade1c3afdb5caf308c54628ad169848d9a24ed598c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/kill-guard.py",
+      "source": "plugins/seat-safety/hooks/kill-guard.py",
+      "transform": "copy",
+      "sha256": "729789a1929f7a72dff5e2ff2134de03616ada1f2f50878683b0ec69c3ac082e",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_constants.py",
+      "source": "plugins/seat-safety/hooks/killguard_constants.py",
+      "transform": "copy",
+      "sha256": "23d8b4dccae52d1b9f2da224ccff773646309de344d1d6a571d4bb822cd1369f",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_guard.py",
+      "source": "plugins/seat-safety/hooks/killguard_guard.py",
+      "transform": "copy",
+      "sha256": "ba1add23961aab61647693760b19b6a0625a5ef87629b9c625ef579573949efa",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_lexer.py",
+      "source": "plugins/seat-safety/hooks/killguard_lexer.py",
+      "transform": "copy",
+      "sha256": "25aed281d885f9352b5b6f992976401a5ad61e2ec0553a943d82ec5e5908ec18",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_options.py",
+      "source": "plugins/seat-safety/hooks/killguard_options.py",
+      "transform": "copy",
+      "sha256": "dfaaf5047505447437ef0bde8eadbf28bb1a61f9fd08adbbebb6d300f8bd9c69",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_process.py",
+      "source": "plugins/seat-safety/hooks/killguard_process.py",
+      "transform": "copy",
+      "sha256": "beaaeae3587e1fd37715534638669a59a66e3450e003cdd82249cbed4d538bf7",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_profile.py",
+      "source": "plugins/seat-safety/hooks/killguard_profile.py",
+      "transform": "copy",
+      "sha256": "3c1751749b8152e68ac5562443946aecdbf21c303bb5c8072373276550a15abc",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/seat-safety/hooks/killguard_unwrap.py",
+      "source": "plugins/seat-safety/hooks/killguard_unwrap.py",
+      "transform": "copy",
+      "sha256": "648ab55610ba4b69dd4499f130661f95467f3307b343665f18bae61f6a792b52",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/.codex-plugin/plugin.json",
+      "source": "plugins/skillcraft/.claude-plugin/plugin.json",
+      "transform": "manifest",
+      "sha256": "72fa7aff9f577eb51e0ec7afea1d3cc3ff5f5ee3a524fa923916e16e3b952f4c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/CHANGELOG.md",
+      "source": "plugins/skillcraft/CHANGELOG.md",
+      "transform": "copy",
+      "sha256": "87a15e1b71eca43751f9ebc0bcabff246c18e440138cdab2a41b630c37b76ec9",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/LICENSE-APACHE",
+      "source": "plugins/skillcraft/LICENSE-APACHE",
+      "transform": "copy",
+      "sha256": "6ffa7a53c7d62768d19a280fe51e247c32c53690b9e7f46fd230bc2a8c845f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/LICENSE-MIT",
+      "source": "plugins/skillcraft/LICENSE-MIT",
+      "transform": "copy",
+      "sha256": "cde20d71b57e03f9cab77a6de0fb37edd83967dac2db4a3f510b16720a5451a0",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/NOTICE",
+      "source": "codex skillcraft attribution template",
+      "transform": "copy",
+      "sha256": "9517a9e4d67532efb11f3620a6188e904545e7c52f5fcb500243197a13d5c9e5",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/README.md",
+      "source": "plugins/skillcraft/README.md",
+      "transform": "copy",
+      "sha256": "7ebf2ed5bb0980ab493403743fa0b5d3c6c5cbf9ffcf8aff68a4e49f18ebf701",
+      "mode": "0644"
+    },
+    {
+      "path": "plugins/skillcraft/skills/skill-evaluation/SKILL.md",
+      "source": "plugins/skillcraft/skills/skill-evaluation/SKILL.md",
+      "transform": "copy",
+      "sha256": "3d2774bfb428d4833b59483380acf82c86c5ff3c058b0e27765ddfd54bf22086",
+      "mode": "0644"
+    }
+  ],
+  "omitted": [
+    {
+      "plugin": "devflow",
+      "path": "agents/cold-reader.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "perspectives",
+      "path": "agents/adversarial-reviewer.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "perspectives",
+      "path": "agents/architect.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "perspectives",
+      "path": "agents/devils-advocate.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "perspectives",
+      "path": "agents/optimist.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "perspectives",
+      "path": "agents/pessimist.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "reviewflow",
+      "path": "agents/breaker.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "reviewflow",
+      "path": "agents/lens.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    },
+    {
+      "plugin": "sddflow",
+      "path": "skills/rules/SKILL.md",
+      "reason": "Requires human invocation by name"
+    },
+    {
+      "plugin": "sddflow",
+      "event": "PostToolUseFailure",
+      "reason": "Codex CLI 0.162.1 has no PostToolUseFailure event"
+    },
+    {
+      "plugin": "skillcraft",
+      "path": "agents/skill-writer.md",
+      "reason": "Codex CLI 0.162.1: no plugin route for agents observed"
+    }
+  ]
+}

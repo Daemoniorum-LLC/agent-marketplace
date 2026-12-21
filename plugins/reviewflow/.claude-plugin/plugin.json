@@ -1,0 +1,10 @@
+{
+  "name": "reviewflow",
+  "version": "0.4.2",
+  "description": "Code review for any repo: review a local diff against a ten-category review map, with typed findings, stable ids, and read-only lens agents for larger diffs. Host-agnostic; no hooks, no bundled servers.",
+  "author": {
+    "name": "Daemon"
+  },
+  "keywords": ["review", "code-review", "diff"],
+  "license": "MIT OR Apache-2.0"
+}

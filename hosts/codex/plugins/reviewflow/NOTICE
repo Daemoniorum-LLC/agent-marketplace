@@ -1,0 +1,16 @@
+reviewflow
+
+Copyright © 2026 Jacob Leonard Crook.
+Distributed by Daemoniorum, LLC.
+
+Covered work means all plugin material in this package except material under separate terms.
+Choose MIT OR Apache-2.0 for covered work. See LICENSE-MIT and LICENSE-APACHE.
+Unless stated otherwise, contributions are accepted under both licenses.
+
+Includes adapted review procedures. This package omits the agent prompt files.
+The name "Daemoniorum" and associated trademarks may not be used to
+endorse or promote products derived from this Software without specific
+prior written permission.
+
+Preserve notices required by your chosen license and any applicable
+third-party terms. No endorsement or trademark rights are implied.

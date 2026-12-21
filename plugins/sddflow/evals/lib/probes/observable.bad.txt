@@ -1,0 +1,2 @@
+Before I write the spec, 1 question.
+Q1 (D1, scope). Should I write it in Python or in Go?

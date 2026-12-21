@@ -1,0 +1,10 @@
+{
+  "name": "general-gates",
+  "version": "0.4.0",
+  "description": "PreToolUse gates for any repo: refuse a destructive tmux command that does not name its own socket, and refuse a curl request body read from a shared temp file that is not the session's own. Each gate can be switched off in gates.json.",
+  "author": {
+    "name": "Daemon"
+  },
+  "keywords": ["gates", "tmux", "curl", "hooks"],
+  "license": "MIT OR Apache-2.0"
+}

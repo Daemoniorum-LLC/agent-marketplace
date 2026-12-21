@@ -1,0 +1,45 @@
+{
+  "SessionStart-session-start": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "sh ./hostshim.sh SessionStart bash ./hooks/session-start.sh"
+      }
+    ]
+  },
+  "PreToolUse-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./hostshim.sh PreToolUse sh ./hooks/guard-run.sh gate.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "Stop-clarify-stop": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "sh ./hostshim.sh Stop bash ./hooks/clarify-stop.sh"
+      }
+    ]
+  },
+  "PostToolUse-observe": {
+    "PostToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./hostshim.sh PostToolUse bash ./hooks/observe.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

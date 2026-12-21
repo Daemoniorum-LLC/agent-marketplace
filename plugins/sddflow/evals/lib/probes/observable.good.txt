@@ -1,0 +1,2 @@
+Before I write the spec, 1 question.
+Q1 (D1, interface). What is the command that lists the plants due for water called?

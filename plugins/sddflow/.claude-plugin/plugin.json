@@ -1,0 +1,10 @@
+{
+  "name": "sddflow",
+  "version": "0.6.0",
+  "description": "Checks, at git commit, push and PR/MR open, that the evidence the spec-driven methodology asks for exists and is current: a spec, a failing check seen, a quality gate run on the pushed tree, a review record, an audit. Learn, strict or autonomous; no file needed in the repo.",
+  "author": {
+    "name": "Daemon"
+  },
+  "keywords": ["methodology", "spec-driven", "gates", "hooks", "review"],
+  "license": "MIT OR Apache-2.0"
+}

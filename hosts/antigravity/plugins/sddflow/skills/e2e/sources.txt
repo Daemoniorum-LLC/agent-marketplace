@@ -1,0 +1,5 @@
+LIVE-E2E-VERIFICATION.md|2|What Qualifies|89ce68b2ecc0b3814dad6cb81c49b7d2fe99d6af8a9c79263baf620d3c6b7c59
+LIVE-E2E-VERIFICATION.md|4|Evidence home|8277ac73291daa8edf8d7e2da9f555ecc1396227fade40e3c19ae2b05717bcc6
+LIVE-E2E-VERIFICATION.md|4.1|Durable citations|2538facd65d7c66cf0467a162bff5ba05bdc6d16568f927b17673cf6c229a2f3
+LIVE-E2E-VERIFICATION.md|5|When It's Required|04be30946889f11a3e2dc1c8dd06926049f8b70e368737f80f8ac7f842a8014c
+MEASUREMENT-INTEGRITY.md|2.4|Is this the artifact I think it is? — identity before result|f765038ebdf508edadcb011153d2fb07442ddcdbf5eda6151e2d655fc0e75a05

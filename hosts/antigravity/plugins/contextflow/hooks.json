@@ -1,0 +1,18 @@
+{
+  "Stop-stop": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "sh ./hostshim.sh Stop bash ./hooks/stop.sh"
+      }
+    ]
+  },
+  "SessionStart-session-clear": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "sh ./hostshim.sh SessionStart bash ./hooks/session-clear.sh"
+      }
+    ]
+  }
+}
